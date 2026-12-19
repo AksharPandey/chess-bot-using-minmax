@@ -29,7 +29,7 @@ chess/
  
 The bot uses minimax search — it looks ahead a few moves, assumes both sides play optimally, and picks the move that leads to the best position. White tries to maximize the score, black tries to minimize it.
  
-Positions are evaluated purely by material:
+Positions are evaluated by material, center control and piece square tables:
  
 | Piece | Value |
 |-------|-------|
