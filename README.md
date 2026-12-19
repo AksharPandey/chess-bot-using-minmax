@@ -51,8 +51,7 @@ chess_main.py
 Enter coordinates as row and column numbers (1-indexed). The board is printed after each move with row numbers on the right and column numbers along the bottom.
  
 ## Known limitations / planned improvements
- 
-- No castling or en passant yet
+
 - No pawn promotion
 - Terminal UI is minimal / Gonna add a GUI 
 
